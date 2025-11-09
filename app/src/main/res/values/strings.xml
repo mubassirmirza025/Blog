@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Wordnest</string>
+    <string name="logo">Logo</string>
+    <string name="splash_thought">Share your journey \n Inspire another</string>
+    <string name="name_mean">A cozy place for words</string>
+    <string name="login">LogIn</string>
+    <string name="new_user">New here?</string>
+    <string name="register">Register</string>
+    <string name="blog_thought">Share your story \n with us</string>
+    <string name="blog">blog</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="welcome_thought">Share your thought with the world</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="forgot_password">forgot password?</string>
+    <string name="create_account">Create your account</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="register_thought">Every idea deserves a place to live</string>
+    <string name="save_blogs">Save Blogs</string>
+    <string name="new_feeds">New feeds</string>
+    <string name="add_blog">Add Blog</string>
+    <string name="back">Back</string>
+    <string name="add_new_blog_here">Add New Blog Here</string>
+    <string name="blog_description">Blog Description</string>
+    <string name="blog_title">Blog Title</string>
+    <string name="heading">Please Start Writting Better Git Commits</string>
+    <string name="description">I recently read a helpful article on Hashnode by Mubasshir Mirza Write Git Commit Message Your Collegeous Will Love . and its inspired me to drive a little deepper into unserstanding what makes a Git commit good or bad</string>
+</resources>

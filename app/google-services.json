@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437757628400",
+    "project_id": "wordnest-8e3a3",
+    "storage_bucket": "wordnest-8e3a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437757628400:android:31f66e91c299e7b2825735",
+        "android_client_info": {
+          "package_name": "com.example.blog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJyCaMAYquDGoEaeiQUzp_LjmGJp2IdKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
